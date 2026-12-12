@@ -1,0 +1,44 @@
+{
+  "original": "ort-wasm-simd-threaded.jsep.wasm",
+  "size": 21596019,
+  "sha256": "c46655e8a94afc45338d4cb2b840475f88e5012d524509916e505079c00bfa39",
+  "partCount": 6,
+  "parts": [
+    {
+      "index": 1,
+      "name": "ort-wasm-simd-threaded.jsep.wasm.part001",
+      "offset": 0,
+      "size": 3599337
+    },
+    {
+      "index": 2,
+      "name": "ort-wasm-simd-threaded.jsep.wasm.part002",
+      "offset": 3599337,
+      "size": 3599337
+    },
+    {
+      "index": 3,
+      "name": "ort-wasm-simd-threaded.jsep.wasm.part003",
+      "offset": 7198674,
+      "size": 3599337
+    },
+    {
+      "index": 4,
+      "name": "ort-wasm-simd-threaded.jsep.wasm.part004",
+      "offset": 10798011,
+      "size": 3599336
+    },
+    {
+      "index": 5,
+      "name": "ort-wasm-simd-threaded.jsep.wasm.part005",
+      "offset": 14397347,
+      "size": 3599336
+    },
+    {
+      "index": 6,
+      "name": "ort-wasm-simd-threaded.jsep.wasm.part006",
+      "offset": 17996683,
+      "size": 3599336
+    }
+  ]
+}
